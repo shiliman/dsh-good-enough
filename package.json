@@ -1,0 +1,28 @@
+{
+  "name": "dsh-good-enough",
+  "version": "0.1.0",
+  "description": "我觉得够好了：同一任务修太久（过拟合、越改越差）时，在流程里注入一次「先审阅再继续」的提醒，要求派独立子代理对比基线判断，说不出具体修改点就停手。",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-slots"]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1"
+  },
+  "license": "MIT"
+}

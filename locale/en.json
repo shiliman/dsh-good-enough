@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "I think it's good enough",
+    "description": "After too many steps on one task, asks the assistant to spawn a plain, read-only reviewer subagent to judge whether the work is getting worse, and stop when it is.",
+    "detail": "docs/DETAIL.md"
+  }
+}
