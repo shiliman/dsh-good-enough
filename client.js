@@ -126,9 +126,9 @@ window.__ModuleLoader__.load({
             }, h('i', null)),
             h('span', { 'data-ge-grow': '', 'data-ge-note': '' },
               enabled
-                ? '已开启：同一 turn 修到阈值步数时，会提醒肥鱼先派独立子代理审阅再继续。'
+                ? '已开启：同一 turn 修到阈值步数时，会提醒助手先派独立子代理审阅再继续。'
                 : '已关闭：不再提醒（配置仍保留）。')),
-          h('div', { 'data-ge-note': '' }, '插件只在流程里加一条提醒，不自动拦截、不自动回退版本；审阅由肥鱼按要求执行。')),
+          h('div', { 'data-ge-note': '' }, '插件只在流程里加一条提醒，不自动拦截、不自动回退版本；审阅由助手按要求执行。')),
 
         h('div', { 'data-ge-sec': '' },
           h('div', { 'data-ge-h': '' }, '触发阈值'),
@@ -166,7 +166,7 @@ window.__ModuleLoader__.load({
               value: cfg.mode,
               onChange: (e) => set('mode', e.target.value),
             },
-              h('option', { value: 'advise' }, '建议（advise）：只提醒，由肥鱼自己判断'),
+              h('option', { value: 'advise' }, '建议（advise）：只提醒，由助手自己判断'),
               h('option', { value: 'enforce' }, '强制（enforce）：提醒里明确要求先审阅、拿不出具体点就停手'))),
           h('div', { 'data-ge-note': '' }, '两种模式都不会自动改文件或回退版本，区别只在提醒文案的强硬程度。')),
 
